@@ -50,7 +50,7 @@ The **Secure Orbit** series (YouTube) walks through these designs as architectur
 
 - LinkedIn: [Shizao (John) Zhang](https://www.linkedin.com/in/%E5%BC%B5%E6%99%82%E9%80%A0mayer/)
 - YouTube (Secure Orbit): [@TheJohnZao](https://www.youtube.com/@TheJohnZao)
-- X: [@f31823601](https://x.com/f31823601)
+- X: [@TheJohnZao](https://x.com/TheJohnZao)
 
 Open to cloud security roles from early 2027. The best way to reach me is LinkedIn.
 
